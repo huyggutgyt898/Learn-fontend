@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+
+    <style>
+        table, th, tr, td{
+            border: 2px solid orange;
+        }
+
+        table{
+            border-collapse: collapse; /* gộp các đường viền lại với nhau thành nét liền mạch*/
+        }
+
+        /* giúp căn chỉnh kích thươc ô của hàng ngang và cột dọc, có điều chỉnh căn giữa */
+        td{
+            height: 40px;
+            width: 150px;
+            text-align: center;
+        }
+    </style> 
+</head>
+<body>
+    <table>
+        <thead>
+            <th>STT</th>
+            <th>Họ Tên</th>
+            <th>Tuổi</th>
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>1</td>
+            <td>Hoàng Minh Hiếu</td>
+            <td>19</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Huỳnh Thiên Bảo</td>
+            <td>18</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Nguyễn Tiến Hợp</td>
+            <td>20</td>
+        </tr>
+    </tbody>
+    </table>
+</body>
+</html>

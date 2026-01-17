@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <style>
+        h1{
+            font-size: 90px;
+            text-align: center;
+        }
+
+        /* Kích thước cho màn hình desktop */
+        @media screen and (min-width: 1024px){
+            h1{
+                color: red;
+            }
+        }
+        /* Kích thước cho màn hình tablet */
+        @media screen and (min-width: 768px) and (max-width: 1023px){
+            h1{
+                color: green;
+            }
+        }
+        /* kích thước cho thiết bị di động */
+        @media screen and (max-width: 767px){
+            h1{
+                color: blue;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello Media Query</h1>
+</body>
+</html>

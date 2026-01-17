@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+
+    <style>
+        #div_1{
+            width: 400px;
+            height: 400px;
+            border: 3px solid red;
+            position: relative; /* Nếu ko có relative làm khung cố định thì khung mặc định sẽ là kích thước của trình duyệt 
+            và div_2 sẽ dựa trên đó mà sẽ có một vị trí ngoài khung của div_1 */
+        }
+        #div_2{
+            width: 50px;
+            height: 50px;
+            background-color: green;
+            position: absolute; /* Sẽ cho thể này ở một ví trí trong một thẻ nào đó hoặc là trong khung phần body */
+            right: 20px;
+            top: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div id="div_1">
+        <div id="div_2"></div>
+    </div>
+</body>
+</html>

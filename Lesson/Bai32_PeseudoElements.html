@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peseudo elements</title>
+    <style>
+        /* Thêm nội dung trước class para2 */
+        .para2::before{
+            content: "- ";
+            color: red;
+            font-weight:900;
+        }
+            /* Thêm nội dung sau class para2 */
+            .para2::after{
+                content: " *";
+                color: red;
+                font-weight:900;
+            }
+
+        /* Định dạng chữ cái đầu của thẻ h2 */
+        h2::first-letter{
+            font-size: 50px;
+            font-weight: bold;
+        }
+
+        /* Định dạng dòng đầu tiên của thẻ class para1 */
+        .para1::first-line{
+            color: rgb(26, 4, 53);
+            font-weight: bold;
+        }
+        /* Đinh dạng khi bôi đen thẻ h2 */
+        h2::selection{
+            background: red;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h2>Đây là tiêu đề</h2>
+    <p class="para2">I miss you and I want to you.</p>
+    <p class="para2">I miss you and I want to you.</p>
+    <p class="para2">I miss you and I want to you.</p>
+    <p class="para2">I miss you and I want to you.</p>    
+    <p class="para2">I miss you and I want to you.</p>
+    <p class="para2">I miss you and I want to you.</p>
+    <p class="para2">I miss you and I want to you.</p>
+    <p class="para2">I miss you and I want to you.</p>
+    <hr>
+    <p class="para1">
+        In today’s globalized world, learning English has become more important than ever.<br>
+        English is considered the international language of communication, business, science, and technology. <br>
+        Being able to speak and understand English allows people to connect with others from different cultures and backgrounds.<br>
+        It opens the door to countless opportunities, such as studying abroad, working in international companies,
+        and accessing a vast amount of information online. <br>Furthermore, many of the world’s most influential books, movies,
+        and websites are written in English, so knowing the language helps us enjoy and understand them better.<br>
+        Learning English also improves cognitive skills, such as memory, creativity, and problem-solving. <br>
+        Although mastering a new language can be challenging, the benefits it brings are definitely worth the effort.<br>
+        By practicing regularly, listening to native speakers, and using English in daily life, anyone can improve their skills over time.<br>
+        In short, English is not just a subject to study; it is a powerful tool that connects people 
+        and creates opportunities in every part of the world.<br>
+    </p>
+</body>
+</html>

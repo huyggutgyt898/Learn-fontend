@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MEDIA</title>
+    </head>
+
+    <body>
+        <h3>Đưa file mp3 vào trang web</h3>
+        <audio controls>
+            <!--Attribute controls hiện thị nút tua, bật, tắt và cả tải về. Nếu ko có nó thì ko thể nghe được đoạn audio-->
+            <source src="Sound\Nơi Này Có Anh.mp3" type="audio/mp3">
+        </audio>
+
+        <h3>Đưa file mp4 vào trang web</h3>
+        <video style="width:500px; height:auto;" controls>
+            <source src="video\Test.mp4" type="video/mp4">
+        </video>
+
+        <h3>Đưa video youtube vào trang web</h3>
+        <!--Vào youtube rồi vô phần chia sẻ và lấy phần nhúng của html và ném vào code rồi video sẽ được hiện lên trang web có thể tùy chinh lại các thông số sao cho phù hợp ví dụ: kích thớc, vị trí,...-->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/i7NpREjTWPQ?si=QkzzbRwR1bVFEQ0W" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h3>Đưa google map vào trang web</h3>
+        <!--Vào gg map chọn một địa điểm và nhấn vào phần chia sẻ rồi lấy phần code html nhúng trực tiếp vào code-->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d250267.61281286765!2d106.32189505!3d11.448752350000007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310b5a95a082125b%3A0xe9440b5533dfd30e!2zSOG7kyBE4bqndSBUaeG6v25n!5e0!3m2!1svi!2s!4v1759462031116!5m2!1svi!2s" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Các thuộc tính trang trí chữ viết</title>
+
+    <style>
+        /* lấy phông từ bên ngoài từ gg fonts sao đó tải mẫu đó về rồi trong folder thì lấy file có đuôi là .ttf
+        và đưa nó gần vào file code để gọi sau đó đặt tên cho nó trong font-family rồi dẫn đường dẫn.
+        cuối cùng thì trong phần thuộc tính của thẻ thì gọi nó ra với cái tên đã đặt. */
+        @font-face{
+            font-family: demo;
+            src: url(./Style/PlaywriteUSModern-Regular.ttf);
+        }
+        p{
+            /* font-style: italic;   -> giúp in nghiêng */
+            /* font-style: oblique;  -> giúp in nghiêng */
+            /* font-style: normal;   -> giống dạng bình thường */
+
+            /* font-size: 30px;  -> giúp thay đổi kích thước cỡ chữ theo mong muốn*/
+
+            /* font-weight:bold;  giúp làm đậm hay thanh nét chữ và có các sự lựa chọn từ 100 đến 900 hay là chữ như bold(đậm) hay lighter(thanh) */
+            
+            font-family:demo; /*giúp thay đổi phông chữ theo mong muốn */
+
+            color: red; /* màu sắc của chữ */
+
+            background: yellow;  /* màu sắc của nền chữ */
+            /* muốn màu sắc phong phú hơn thì sử dụng các mã mày có sẵn trên vs code hoặc trên web */
+            
+        }
+    </style>
+</head>
+<body>
+    <p>
+        Thông cáo nói thêm: "Chúng tôi kêu gọi các nước, đặc biệt là Mỹ, tuần thủ các cam kết và luật pháp quốc tể để
+        tránh bất cứ hậu quả tiêu cực nào." Taliban không nêu rõ "hậu quả" đó có thể là gì.
+    </p>
+</body>
+</html>

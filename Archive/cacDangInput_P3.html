@@ -1,0 +1,41 @@
+<!DOCTYPe html>
+<html>
+    <head>
+        <title>index</title>
+    </head>
+
+    <body>
+        <h3>Input Dạng date</h3>
+        <form action="action_page" method="POST">
+            <label for="txt-Date">Vui lòng chọn ngày</label>
+            <input type="date" id="txt_Date" name="Date" min="2025-01-01" max="2026-12-31">
+            <!--max và min dùng để giới hạn thời gian mà người dùng có thể lựa chọn-->
+            <button type="submit">Gửi</button>
+        </form>
+        <hr>
+
+        <h3>Input dang time</h3>
+        <form action="action_page" method="POST">
+            <label for="txt-Time">Vui lòng chọn giờ</label>
+            <input type="time" id="txt-Time" name="Time">
+            <button type="submit">Gửi</button>
+        </form>
+        <hr>
+
+        <h3>Input dạng week</h3>
+        <form action="action_Page" method="POST">
+            <label for="txt-Week">Vui lòng chọn tuần</label>
+            <input type="week" id="txt-Week" name="Week">
+            <button type="submit">Gửi</button>
+        </form>
+        <hr>
+
+        <h3>Input dạng tệp</h3>
+        <form action="action_Page" method="POST">
+            <label for="txt-File">Vui lòng chọn tệp trong máy</label>
+            <input type="file" id="txt-File" name="File" multiple>
+            <!--Attribute multiple giúp người dùng có thể chọn nhiều hơn 1 tệp để gửi lên sever-->
+            <button type="submit">Gửi</button>
+        </form>
+    </body>
+</html>

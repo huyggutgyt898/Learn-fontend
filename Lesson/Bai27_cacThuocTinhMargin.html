@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+        }
+        .box1{
+            background-color: yellow;
+            /* cách viết thứ 2 */
+            border: 10px dashed blue;
+            margin-bottom: 20px;
+        }
+        .box2{
+            background-color: green;
+            padding: 10px;
+            border-right-width: 10px; /* độ dày viền */
+            border-right-style: solid; /* kiểu viền */
+            border-right-color: red; /* Màu viền */
+            border-radius: 5px; /* Bo tròn các góc của viền */
+            margin: 30px 20px 17px 26px; /* khoảng cách từ box2 đến các phần tử xung quanh */
+        }
+        .box3{
+            width:40px;
+            height:40px;
+            background-color:rgb(219, 15, 69);
+            margin: auto; /* căn giữa box 2 trong box 3 */
+        }
+    </style>
+</head>
+<body>
+    <div class="box1 box"></div>
+    <div class="box2 box">
+        <div class="box3"></div>
+    </div>
+</body>
+</html>

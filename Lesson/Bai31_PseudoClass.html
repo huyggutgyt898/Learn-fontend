@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Class</title>
+    <style>
+        h2:hover{
+            color: red;
+            background: blue;
+        }
+        a:active{
+            color: yellow;
+            background: green;
+        }
+        table, th, tr, td{
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+        th{
+            width: 150px;
+            height: 20px;
+        }
+        td{
+            text-align: center;
+        }
+
+        /* Chọn dòng đầu tiên và dòng cuối cùng của bảng và tbody trước class giả để chỉ thay đổi thuộc tính ở phần body 
+        mà ko thay đổi phần tiêu đề
+        tbody tr:first-child{
+            color: while;
+            background-color: green;
+        }
+        
+        tbody tr:last-child{
+            color: while;
+            background-color: green;
+        }
+
+         chọn dòng thứ 3 của bảng và thay đổi thuộc tính của nó
+        tbody tr:nth-child(3){
+            color: red;
+            background-color: yellow; 
+        }  */
+
+        /* thày đổ màu ở các dòng chắn */
+        tbody tr:nth-child(even){
+            background-color: rgb(164, 26, 26);
+        }
+        /* Thay đổi màu ở các dòng lẻ */
+        tbody tr:nth-child(odd){
+            background-color:aqua
+        }
+    </style>
+</head>
+<body>
+    <h2>Đây là tiêu đề</h2>
+    <a href="https://dantri.com.vn">Đây là báo dân trí</a>
+
+    <hr>
+
+    <table>
+        <thead>
+            <th>Họ Tên</th>
+            <th>Tuổi</th>
+            <th>Địa chỉ</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hoàng Minh Hiếu</td>
+                <td>19</td>
+                <td>Bình phước</td>
+            </tr>
+            <tr>
+                <td>Nguyễn Văn A</td>
+                <td>28</td>
+                <td>Bình Thuận</td>   
+            </tr>
+            <tr>
+                <td>Trần Thị B</td>
+                <td>71</td>
+                <td>Quãng Ngãi</td>
+            </tr>
+            <tr>
+                <td>Huỳnh Thiên Bảo</td>
+                <td>19</td>
+                <td>Bến Tre</td>
+            </tr>
+            <tr>
+                <td>Phạm Thị C</td>
+                <td>35</td>
+                <td>Hồ Chí Minh</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

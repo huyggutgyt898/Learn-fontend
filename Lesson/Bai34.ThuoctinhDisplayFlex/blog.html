@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <style>
+        body{
+            margin: 0px; /* bỏ khoảng trắng mặc định của trình duyệt */
+        }
+        .blog-layout{
+            display: flex; /* Sử dụng flex để cho các phần tử con xếp về phía ngang */
+            justify-content: space-evenly; /* Cho các phần tử con bên trong và bên ngoài thẻ có khoảng cách đều nhau */
+        }
+        .blog-item{
+            background-color:rgb(240, 229, 65);
+        }
+        .blog-1{
+            flex-basis: 20%; /* Chiếm 20% chiều rộng của thẻ cha chứa nó "blog-layout" */
+        }
+        .blog-2{
+            flex-basis: 50%;    /* Chiếm 50% chiều rộng của thẻ cha chứa nó "blog-layout" */
+        }
+        .blog-3{
+            flex-basis: 20%;    /* Chiếm 20% chiều rộng của thẻ cha chứa nó "blog-layout" */
+        }
+    </style>
+</head>
+<body>
+    <h1>Tạo blog bằng flex</h1>
+    <div class="blog-layout">
+        <div class="blog-item blog-1">
+            <h2>Tóm tắt bài viết</h2>
+            <p>Last summer, I visited a small coastal town where the air smelled of salt and flowers. Every morning, fishermen returned with fresh catches, and the sunsets painted the sky orange and pink. It was peaceful, unforgettable, and full of warmth.</p>       
+        </div>
+
+        <div class="blog-item blog-2">
+            <h2>Tiêu đề bài viết</h2>
+            <p>Last summer, I visited a small coastal town where the air smelled of salt and flowers. Every morning, fishermen returned with fresh catches, and the sunsets painted the sky orange and pink. It was peaceful, unforgettable, and full of warmth.</p>       
+        </div>
+
+        <div class="blog-item blog-3">
+            <h2>Bài viết liên quan</h2>
+            <p>Last summer, I visited a small coastal town where the air smelled of salt and flowers. Every morning, fishermen returned with fresh catches, and the sunsets painted the sky orange and pink. It was peaceful, unforgettable, and full of warmth.</p>       
+        </div>
+    </div>
+</body>
+</html>

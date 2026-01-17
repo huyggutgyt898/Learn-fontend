@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cách đặt biến trong css</title>
+
+    <style>
+        /* khai báo biến trong css */
+        :root{
+            --text-color: orange;
+            --bg-color: rgb(89, 116, 57);
+        }
+
+        h1, p{
+            /* Gọi ra hàm chọn thuộc tính trong phần root đã khai báo */
+            color: var(--text-color);
+        }
+        p{
+            
+            font-style: italic;
+        }
+        .bg{
+            background-color: var(--bg-color);
+        }
+    </style>
+</head>
+<body>
+    <h1>Trung Quốc lệnh doanh nghiệp nhà nước mua lại tài sản của Evergrande</h1>
+    <p>Bắc kinh đang lệnh cho một số công ty thuộc sở hữu của chính phủ và nhà phát triển bất động sản do nhà nước hậu thuẫn mua lại một số tài sản của Evergrande.</p>
+    <hr>
+
+    <h1>CEO Samsung Việt Nam hé lộ về dự án 220 triệu USD và lời hứa cứ điểm</h1>
+    <p class="bg">Một không khí hối hả làm việc tại công trường dự án Trung tâm Nghiên cứu và phát 
+        triển R&D của Samsung tại Khu công nghệ cao TP HCM (SHTP) ở quận 9, TP HCM.</p>
+    <hr>
+
+    <h1>Thủ tướng "thúc" giải ngân 250.000 tỷ đồng, phê bình nơi đạt dưới 40%</h1>
+    <p>Thủ tướng yêu cầu phải xem xét giải ngân nguồn vốn đầu tư công 250.000 tỷ 
+        đồng còn lại của năm 2021 là nhiệm vụ chính trị quan trọng, không để 
+        xảy ra tình trạng "nước đến chân mới nhảy", ảnh hưởng đến tăng trưởng   kinh tế.</p>
+    <hr>
+</body>
+</html>

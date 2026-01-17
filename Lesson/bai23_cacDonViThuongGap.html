@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice</title>
+
+    <style>
+        #div-1 {
+            width: 400px;
+            height: 300px;
+            background-color:chartreuse;
+        }
+
+        #div-2{
+            width: 60%;
+            height: 400px;
+            background-color: red; 
+        }
+
+        #div-3{
+            width: 50%;
+            height: 300px;
+            background-color: blue; 
+        }
+
+        html{
+            font-size: 20px;
+        }
+
+        p{
+            /* số trước rem là số lần kích thước chữ của một thẻ so với kích chữ trong thẻ html */
+            /* ví dụ trong thẻ p này là 2 rem tức là kích thước của chữ gấp 2 lần kích thước chữ trong thẻ html => 2.20=40 */
+            font-size: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <p>I prepare john gg meet.</p>
+    <!--Đơn vị px sẽ cố định sẽ không bị thay đổi kích thước khi thu nhỏ hay phóng to khung hình-->
+    <div id="div-1"></div>
+    <hr>
+    <!--Đơn vị % sẽ bị thay đổi kích thước khi phóng to hay thu nhỏ khung hình và nó sẽ tỷ lệ với khung hình theo tỷ lệ %-->
+    <div id="div-2">
+        <!--Phần tử với id là div-3 nằm trong sẽ chiếm luôn chiếm tỷ lệ với id div-2 là 50% -->
+        <div id="div-3"></div>
+    </div>
+</body>
+</html>

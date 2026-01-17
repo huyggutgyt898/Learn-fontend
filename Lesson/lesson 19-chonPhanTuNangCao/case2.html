@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Page 2</title>
+        <style>
+            /* dấu ">" giúp chỉ những thẻ trong div thuộc kế bên trong nó thì mới có thể thay đổi thuộc tính*/
+            #div1>p{
+                color: red;
+                font-size: 30px;
+            }
+
+            /* những thẻ p bên trong thẻ div và bên trong một thẻ div có thuộc tính div1 thì mới thay đổi thuộc tính*/
+            #div1 div p{
+                color: green;
+                background: yellow;
+            }
+            
+            /*Thẻ nằm ngoài và kế bên thẻ div thì cách 1 đó là đặt tên class trùng nhau cho các thẻ p*/
+            /* .Para{
+                font-size: 25px;
+                font-style:italic;
+            } */
+
+            /*Đây là các số 2: thẻ p nằm ngoài thẻ div có id div1 và kế bên thẻ div thì nó mới thay đổi*/
+            #div1~p {
+                font-size: 25px;
+                font-style:italic;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div id="div1">
+            <p>Trung Quốc lệnh doanh nghiệp nhà nước mua lại tài sản của Evergrande</p>
+            <p>CEO Samsung Việt Nam hé lộ về dự án 220 triệu USD và lời hứa cứ điểm</p>
+
+            <div>
+                <p>Thủ tướng "thúc" giải ngân 250.000 tỷ đồng, phê bình nơi đạt dướ 40%</p>
+                <p>Từ tháng 10 vắc xin về nhiều, bộ y tế yêu cầu đẩy nhanh tiến độ tiêm</p>
+            </div>
+        </div>
+
+        <p class="Para">Pháp kêu gọi châu Âu "bớt ngây thơ" và giảm phụ thuộc vào mỹ</p>
+        <p class="Para">Hướng dẫn doanh nghiệp nộp hồ sơ nhận hỗ trợ lao động ngừng việc</p>
+    </body>
+</html>

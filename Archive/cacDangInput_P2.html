@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Các dạng thẻ input phần 2</title>
+    </head>
+
+    <body>
+        <h3>Input select option</h3>
+        <from action="action_page" method="POST">
+            <label for="txt-Car">Vui lòng chọn hãng xe</label>
+            <select name="car" id="txt-Car">
+                <option value="volvo">Hãng xe volve</option>
+                <option value="audi">Hãng xe audi</option>
+                <option value="mercedes">Hãng xe mercedes</option>
+                <option selected value="bmw">Hãng xe bmw</option> <!--selceted có tác dụng làm cho chọn trước vào ô đó trong thanh lựa chọn.-->
+                <option value="lambogini">Hãng xe lambogini</option>
+            </select>
+            <button type="submit">Gửi</button>
+        </from>
+        <hr>
+
+        <h3>Input select option hiển thị nhiều option</h3>
+        <from action="action_page" method="POST">
+            <label for="txt-Car">Vui lòng chọn hãng xe</label>
+            <select name="car" id="txt-Car" size="3" multiple> <!--attribute có tác dụng hiển thị nhiều lựa chọn trên màn hình-->
+                <!--Attribue giúp người dùng chọn được nhiều lựa chọn khi nhấn giữ phím control-->
+                <option value="volvo">Hãng xe volve</option>
+                <option value="audi">Hãng xe audi</option>
+                <option value="mercedes">Hãng xe mercedes</option>
+                <option selected value="bmw">Hãng xe bmw</option> <!--selceted có tác dụng làm cho chọn trước vào ô đó trong thanh lựa chọn.-->
+                <option value="lambogini">Hãng xe lambogini</option>
+            </select>
+            <button type="submit">Gửi</button>
+        </from>
+        <hr>
+
+        <h3>Text area</h3>
+        <form action="action_page" method="POST">
+            <label for="txt-Content">Vui lòng nhập nội dung</label>
+            <textarea required name="content" id="txt-Content" cols="30" rows="10"></textarea>
+            <button type="submit">Gửi</button>
+        </form>
+    </body>
+</html>

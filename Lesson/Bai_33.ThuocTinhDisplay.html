@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display</title>
+    <style>
+        .para{
+            display: inline; /* Cho đoạn văn bản trong thẻ này có độ dài tương ứng với độ dài văn bản và đoạn văn bản trong thẻ dạng inline có thể ghép cùng hàng. */
+        }
+        .para_1{
+            display: block;  /* Đoạn văn bản sẽ có độ dài là kích thước bề rộng của trình duyệt và ko thể ghép đoạn văn bản khác vô đc */
+        }
+        #p-1{
+            display: none;  /* không hiển thị đoạn văn bản */
+        }
+    </style>
+</head>
+<body>
+    <p id="p-1" class="para">I prepare to sleep before 12 p.m. </p>
+    <div class="para">I practive typed on typing club</div>
+    <hr>
+    <span class="para_1">This bed is not sort</span>
+    <strong class="para_1">This is last line</strong>
+</body>
+</html>

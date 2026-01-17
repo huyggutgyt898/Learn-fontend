@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Kiểm tra độ ưu tiên trong css</title>
+        <style>
+            /* Tổng có 100+100+10 = 210  */
+            #div1 #p1.Para{
+                color:darkred
+            }
+
+            /* dùng cả id và class thì có tổng điểm là 110  */
+            #p1.Para{
+                color:gold;
+            }
+            /* Khi chọn id thì có tận 100 điểm */
+            #p1{
+                color:blueviolet;
+            }
+
+            /* Có tận 10 điểm khi dùng class */
+            .Para{
+                color:rgb(34, 204, 19);
+            }
+
+            /* Chỉ có một điểm theo mức độ ưu tiên khi dùng tagname */
+            p{
+                color: red !important;    /*khi viết cú pháp này thì sẽ chuyển trực tiếp thuộc tính thành như mong muốn như vậy mà ko thông qua cách tính điểm nữa */
+            }
+        </style>
+        <!--Vì file css ở phía sau lệnh nên được thực hiện-->
+        <!-- <link rel="stylesheet" href="./DoUuTien.css"> -->
+    </head>
+
+    <body>
+        <div id="div1">
+            <!-- Viết theo kiểm inline thì có tận 1000 điểm -->
+            <p style="color: purple" class="Para" id="p1">Bắc kinh đang lệnh cho một số công ty thuộc sở hữu chính phủ và nhà phát triển bất động sản do nhà nước hậu thuẫn mua lại một số tài sản của Evergrande</p>
+        </div>
+    </body>
+</html>

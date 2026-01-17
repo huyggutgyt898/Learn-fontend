@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+</head>
+<body>
+    <h3>input dang text</h3>
+    <form action="action-page" method="POST">
+        <label for="txt-userName">Tên đăng nhập</label>  <!-- attribute for có tác dụng chỉ cần nhấn vào tên đăng nhập lập tức trỏ đến ô đăng nhập-->
+        <input required type="text" name="UserName" id="txt-userName">
+        <button type="submit">gửi</button>
+    </form>
+
+    <h3>input dạng mât khẩu</h3>
+    <form action="action-page" method="POST">
+        <label for="txt-Password">Mật khẩu</label>  <!-- attribute for có tác dụng chỉ cần nhấn vào tên đăng nhập lập tức trỏ đến ô đăng nhập-->
+        <input required type="password" name="Password" id="txt-Password">
+        <button type="submit">gửi</button>
+    </form>
+
+    <h3>input dạng email</h3>
+    <form action="action-page" method="POST">
+        <label for="txt-Email">Eamil của bạn</label>  <!-- attribute for có tác dụng chỉ cần nhấn vào tên đăng nhập lập tức trỏ đến ô đăng nhập-->
+        <input required type="email" name="Email" id="txt-Email">
+        <button type="submit">gửi</button>
+    </form>
+
+    <h3>input dạng số</h3>
+    <form action="action-page" method="POST">
+        <label for="txt-Quantity">Số lượng sản phẩm</label>  <!-- attribute for có tác dụng chỉ cần nhấn vào tên đăng nhập lập tức trỏ đến ô đăng nhập-->
+        <!--Các attribute như min, max, step có tác dụng trong ô thêm và bớt số-->
+        <input required type="number" name="Quatity" id="txt-Quantity" min="0" max="100" step="10">
+        <button type="submit">gửi</button>
+    </form>
+
+    <h3>input dạng tích</h3>
+    <form action="action-page" method="POST">
+        <input required type="CheckBox" name="Bike" id="txt-Bike" value="Bike">
+        <label for="txt-bike">Xe đạp</label>  <!-- attribute for có tác dụng chỉ cần nhấn vào tên đăng nhập lập tức trỏ đến ô đăng nhập-->
+        <button type="submit">gửi</button>
+    </form>
+
+    <h3>input dạng Radio button</h3>
+    <form action="action-page" method="POST">
+        <input required type="radio" name="Gender" id="txt-Male" value="male">
+        <label for="txt-Male">Nam</label>  <!-- attribute for có tác dụng chỉ cần nhấn vào tên đăng nhập lập tức trỏ đến ô đăng nhập-->
+        <br>
+        <input required type="radio" name="Gender" id="txt-Female" value="female">
+        <label for="txt-Femal">Nữ</label> 
+        <br>
+        <input required type="radio" name="Gender" id="txt-Else" value="else">
+        <label for="txt-Else">Khác</label> 
+        <br>
+        <button type="submit">gửi</button>
+        <!--Nếu muốn chỉ được chọn 1 trong 3 thì phải cùng attribute name còn nếu muốn chọn nhiều hơn 1 lựa chọn thì đặt tên khác đi là được-->
+    </form>
+
+</body>
+</html> 

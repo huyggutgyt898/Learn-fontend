@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Page 4</title>
+    </head>
+
+    <style>
+        /* Chỉ những thẻ nào có attribute title thì mới bị thay đổi*/
+        /* [title] {
+            color: green;
+        } */
+
+        /*chỉ những thẻ p và có attribute title thì mới thay đổi*/
+        /* p[title]{
+            color:green;
+        } */
+
+        /* chỉ khi gọi tên đúng tên thuộc tính trong phần title của những thẻ p thì mới bị thay đổi thuộc tính*/
+        p[title = "baiViet"]{
+            color: green;s
+        }
+
+    </style>
+
+    <body>
+        <div title="baiViet">Bắc kinh đang lệnh cho một số công ty thuộc sở hữu chính phủ và nhà phát triển bất động sản do nhà nước hậu thuẫn mua lại một số tài sản của Evergrande</div>
+        <p title="baiViet">Trung Quốc lệnh doanh nghiệp nhà nước mua lại tài sản của Evergrande</p>
+        <p title="baiViet1">CEO Samsung Việt Nam hé lộ về dự án 220 triệu USD và lời hứa cứ điểm</p>
+        <p title="baiViet2">Pháp kêu gọi châu Âu "bớt ngây thơ" và giảm phụ thuộc vào mỹ</p>
+        <p title="baiViet3">Hướng dẫn doanh nghiệp nộp hồ sơ nhận hỗ trợ lao động ngừng việc</p>
+    </body>
+</html>
